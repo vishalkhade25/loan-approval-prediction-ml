@@ -53,8 +53,7 @@ All models were evaluated on a 30% stratified test split (`300` samples: `211` R
 ## 🚀 How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com
-   cd loan-approval-prediction-ml
+   git clone https://github.com/vishalkhade25/loan-approval-prediction-ml.git
    ```
 2. Install dependencies:
    ```bash
